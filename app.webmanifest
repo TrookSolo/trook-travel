@@ -1,0 +1,25 @@
+{
+  "name": "TROOK TRAVEL | ترووك ترفل",
+  "short_name": "TROOK",
+  "start_url": "./",
+  "scope": "./",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#ffffff",
+  "theme_color": "#0d2541",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
